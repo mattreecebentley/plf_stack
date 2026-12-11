@@ -2010,6 +2010,7 @@ PLF_CONSTFUNC void swap (plf::stack<element_type, allocator_type> &a, plf::stack
 
 #ifdef PLF_STACK_DEFINES
 	#include "plf_tools_undef.h"
+	#undef PLF_STACK_DEFINES
 #endif
 
 #endif // PLF_STACK_H
